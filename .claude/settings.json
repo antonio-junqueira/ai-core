@@ -1,0 +1,20 @@
+{
+  "env": {
+    "ENABLE_LSP_TOOL": "true"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(python:*)",
+      "Bash(pip:*)",
+      "mcp__databricks-notebooks__*",
+      "mcp__slides-writer__*",
+      "mcp__sheets-writer__*",
+      "mcp__glean__*",
+      "mcp__isa-nu-mcp-isa__*"
+    ]
+  },
+  "enabledPlugins": {
+    "python-lsp@claude-plugins-official": true
+  }
+}
